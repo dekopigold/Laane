@@ -96,7 +96,7 @@ p { margin: 0 0 1em; }
 .guide-tete .chapo { color: #E3EEEA; font-size: 1.1rem; max-width: 60ch; }
 .guide-tete-grille { display: grid; gap: 24px; align-items: center; }
 @media (min-width: 800px) { .guide-tete-grille { grid-template-columns: 1fr 180px; } }
-.picto { display: none; }
+.picto { display: none; background: var(--creme); color: var(--vert); border-radius: 22px; padding: 18px; }
 @media (min-width: 800px) { .picto { display: block; width: 180px; height: 180px; justify-self: end; } }
 .ariane { font-size: .9rem; margin-bottom: 12px; color: #CFE0DA; }
 .ariane a { color: #fff; }
